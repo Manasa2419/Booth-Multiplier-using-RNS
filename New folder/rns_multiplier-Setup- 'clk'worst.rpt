@@ -1,0 +1,141 @@
+Setup: 'clk' report for rns_multiplier
+Wed Dec 18 17:46:48 2024
+Quartus Prime Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Slow 1200mV 85C Model Setup: 'clk'
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup: 'clk'                                                                        ;
++----------+-----------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack    ; From Node ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++----------+-----------+--------------+--------------+-------------+--------------+------------+------------+
+; -317.537 ; i[1]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.838    ;
+; -317.500 ; i[0]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.801    ;
+; -317.493 ; i[1]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.785    ;
+; -317.491 ; i[1]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.783    ;
+; -317.486 ; i[1]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.778    ;
+; -317.456 ; i[0]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.748    ;
+; -317.454 ; i[0]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.746    ;
+; -317.449 ; i[0]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.741    ;
+; -317.403 ; i[3]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.704    ;
+; -317.400 ; i[1]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.695    ;
+; -317.369 ; i[2]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.670    ;
+; -317.363 ; i[0]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.658    ;
+; -317.359 ; i[3]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.651    ;
+; -317.357 ; i[3]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.649    ;
+; -317.352 ; i[3]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.644    ;
+; -317.325 ; i[2]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.617    ;
+; -317.323 ; i[2]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.615    ;
+; -317.318 ; i[2]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.610    ;
+; -317.271 ; i[5]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.572    ;
+; -317.270 ; i[1]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.563    ;
+; -317.267 ; i[1]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.560    ;
+; -317.266 ; i[3]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.561    ;
+; -317.264 ; i[1]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.558    ;
+; -317.263 ; i[1]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.557    ;
+; -317.256 ; i[1]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.550    ;
+; -317.256 ; i[1]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.550    ;
+; -317.238 ; i[4]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.539    ;
+; -317.233 ; i[0]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.526    ;
+; -317.232 ; i[2]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.527    ;
+; -317.230 ; i[0]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.523    ;
+; -317.227 ; i[5]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.519    ;
+; -317.227 ; i[0]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.521    ;
+; -317.226 ; i[0]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.520    ;
+; -317.225 ; i[5]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.517    ;
+; -317.220 ; i[5]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.512    ;
+; -317.219 ; i[0]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.513    ;
+; -317.219 ; i[0]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.513    ;
+; -317.194 ; i[4]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.486    ;
+; -317.192 ; i[4]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.484    ;
+; -317.187 ; i[4]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.479    ;
+; -317.143 ; i[7]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.444    ;
+; -317.136 ; i[3]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.429    ;
+; -317.134 ; i[5]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.429    ;
+; -317.133 ; i[3]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.426    ;
+; -317.130 ; i[3]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.424    ;
+; -317.129 ; i[3]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.423    ;
+; -317.122 ; i[3]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.416    ;
+; -317.122 ; i[3]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.416    ;
+; -317.102 ; i[6]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.403    ;
+; -317.102 ; i[2]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.395    ;
+; -317.101 ; i[4]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.396    ;
+; -317.099 ; i[7]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.391    ;
+; -317.099 ; i[2]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.392    ;
+; -317.097 ; i[7]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.389    ;
+; -317.096 ; i[2]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.390    ;
+; -317.095 ; i[2]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.389    ;
+; -317.092 ; i[7]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.384    ;
+; -317.088 ; i[2]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.382    ;
+; -317.088 ; i[2]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.382    ;
+; -317.058 ; i[6]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.350    ;
+; -317.056 ; i[6]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.348    ;
+; -317.051 ; i[6]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.343    ;
+; -317.010 ; i[9]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.311    ;
+; -317.006 ; i[7]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.301    ;
+; -317.004 ; i[5]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.297    ;
+; -317.001 ; i[5]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.294    ;
+; -316.998 ; i[5]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.292    ;
+; -316.997 ; i[5]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.291    ;
+; -316.990 ; i[5]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.284    ;
+; -316.990 ; i[5]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.284    ;
+; -316.974 ; i[8]      ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.275    ;
+; -316.971 ; i[4]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.264    ;
+; -316.968 ; i[4]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.261    ;
+; -316.966 ; i[9]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.258    ;
+; -316.965 ; i[6]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.260    ;
+; -316.965 ; i[4]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.259    ;
+; -316.964 ; i[9]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.256    ;
+; -316.964 ; i[4]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.258    ;
+; -316.959 ; i[9]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.251    ;
+; -316.957 ; i[4]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.251    ;
+; -316.957 ; i[4]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.251    ;
+; -316.930 ; i[8]      ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.222    ;
+; -316.928 ; i[8]      ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.220    ;
+; -316.923 ; i[8]      ; out[18]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.215    ;
+; -316.876 ; i[7]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.169    ;
+; -316.875 ; i[11]     ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.176    ;
+; -316.873 ; i[9]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.168    ;
+; -316.873 ; i[7]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.166    ;
+; -316.870 ; i[7]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.164    ;
+; -316.869 ; i[7]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.163    ;
+; -316.862 ; i[7]      ; out[23]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.156    ;
+; -316.862 ; i[7]      ; out[24]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.156    ;
+; -316.842 ; i[10]     ; out[1]~reg0  ; clk          ; clk         ; 1.000        ; 0.303      ; 318.143    ;
+; -316.837 ; i[8]      ; out[17]~reg0 ; clk          ; clk         ; 1.000        ; 0.297      ; 318.132    ;
+; -316.835 ; i[6]      ; out[19]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.128    ;
+; -316.832 ; i[6]      ; out[21]~reg0 ; clk          ; clk         ; 1.000        ; 0.295      ; 318.125    ;
+; -316.831 ; i[11]     ; out[20]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.123    ;
+; -316.829 ; i[11]     ; out[16]~reg0 ; clk          ; clk         ; 1.000        ; 0.294      ; 318.121    ;
+; -316.829 ; i[6]      ; out[25]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.123    ;
+; -316.828 ; i[6]      ; out[22]~reg0 ; clk          ; clk         ; 1.000        ; 0.296      ; 318.122    ;
++----------+-----------+--------------+--------------+-------------+--------------+------------+------------+
+
+

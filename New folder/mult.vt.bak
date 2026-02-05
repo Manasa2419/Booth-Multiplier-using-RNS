@@ -1,0 +1,12 @@
+module mult_test();
+reg [63:0] a,b;
+wire [127:0] c;
+mult m1 (a,b,c);
+initial begin
+a=22;
+b=10;
+#20
+a=112;
+b=122;
+end
+endmodule

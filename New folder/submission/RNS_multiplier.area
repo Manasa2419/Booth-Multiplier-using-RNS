@@ -1,0 +1,31 @@
+Warning: Design 'RNS_multiplier' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : area
+Design : RNS_multiplier
+Version: S-2021.06-SP5-1
+Date   : Wed Dec 18 05:02:28 2024
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /synopsys/Nangate_FreePDK45/NangateOpenCellLibrary_PDKv1_3_v2010_12/Front_End/Liberty/CCS/NangateOpenCellLibrary.db)
+
+Number of ports:                          105
+Number of nets:                           244
+Number of cells:                          146
+Number of combinational cells:             42
+Number of sequential cells:               103
+Number of macros/black boxes:               0
+Number of buf/inv:                          1
+Number of references:                      10
+
+Combinational area:                144.172001
+Buf/Inv area:                        0.532000
+Noncombinational area:             465.765983
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   609.937984
+Total area:                 undefined
+1

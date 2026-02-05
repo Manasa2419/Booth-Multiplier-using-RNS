@@ -1,0 +1,509 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vblock_cla_generator
+Z0 !s110 1728426835
+!i10b 1
+!s100 dKk[o3NiSQT4_0<8:^XLC0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I]zZ5UfXzWK6ajmP9RnCL71
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/dinesh/work/ECE 244
+Z4 w1728426782
+Z5 8C:/dinesh/work/ECE 244/design.v
+Z6 FC:/dinesh/work/ECE 244/design.v
+!i122 7
+L0 354 39
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1728426835.000000
+Z9 !s107 C:/dinesh/work/ECE 244/design.v|
+Z10 !s90 -reportprogress|300|-work|work|-stats=none|C:/dinesh/work/ECE 244/design.v|
+!i113 1
+Z11 o-work work
+Z12 tCvgOpt 0
+vcla_16_bit
+R0
+!i10b 1
+!s100 dj3^hoP[R[HYi68bTa0_b3
+R1
+IBd>8EEQn3I==7lh<P9WCT0
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 327 18
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+vcla_4_bit
+R0
+!i10b 1
+!s100 ]i`=_Xffb=dF<3:SBINYc3
+R1
+Ia<S8^kL^0jhh9cUQjKLbV0
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 402 59
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+vcla_64_bit
+R0
+!i10b 1
+!s100 MZDdF[38MVR9:MNV9Yk=X3
+R1
+IiYT7El`@MEAlaZ4mPO:>10
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 299 19
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+vmyAND2
+R0
+!i10b 1
+!s100 Jok>`;nn=G^eY^NPaX^e42
+R1
+IN@gUQ8V6@ORkAGMD8Q8Yc2
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 54 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@a@n@d2
+vmyAND3
+R0
+!i10b 1
+!s100 >Ac<b?MNS90o3TeKVZ3HH3
+R1
+I6ZnIiOGGIz6zbG`6dm7?^3
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 66 11
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@a@n@d3
+vmyAND4
+R0
+!i10b 1
+!s100 EGj^?Rgh8RVn1O[gC9NY<1
+R1
+IWA`G9QlB4JSeHjm<6GkCY3
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 78 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@a@n@d4
+vmyAND5
+R0
+!i10b 1
+!s100 <FAfMmMR=0CnCDO9nZP6`0
+R1
+I6_07`zUoZg;PY=EnXV``01
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 88 10
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@a@n@d5
+vmyExOR
+R0
+!i10b 1
+!s100 U]GFZE:_4lVKh:eMB[]kS3
+R1
+Ij>eZROPmW[LEoE5CN_Tke1
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 106 13
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@ex@o@r
+vmyINV
+R0
+!i10b 1
+!s100 e_WRQ^GGzE`AH<S_o<C=70
+R1
+Im:DR6Q6TaHEz4OCm:VO`A0
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 18 12
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@i@n@v
+vmyNAND2
+R0
+!i10b 1
+!s100 mKO?EYeU6_4Do_ld1oM;00
+R1
+IJ@UoghkCNE@=V2PEEgNKJ0
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 31 14
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@n@a@n@d2
+vmyNAND3
+R0
+!i10b 1
+!s100 MW@<<cFg0530mAoVim]L;3
+R1
+IM`mXU7K7>Tn`ih=ba5bV^1
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 228 25
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@n@a@n@d3
+vmyNAND4
+R0
+!i10b 1
+!s100 U38d]DD=a962IIf9BG`Nn3
+R1
+I>AIaZXUY]Um`7EEGWb9413
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 197 26
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@n@a@n@d4
+vmyNAND5
+R0
+!i10b 1
+!s100 Pk4PgJUS<5RQe`0A1T5ed2
+R1
+I2LWfU8Vho<^iRAKG1AdhZ3
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 255 43
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@n@a@n@d5
+vmyNOR2
+R0
+!i10b 1
+!s100 U@?;^T>AZOH?Yo85gAGm41
+R1
+IcO:J>Jc0LDHUdYODXPTJ60
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 2 14
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@n@o@r2
+vmyOR2
+R0
+!i10b 1
+!s100 dIzIW?d7aXX5_E3ABP2T82
+R1
+I[:dD>7S4>Km76J`CMEV^43
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 185 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@o@r2
+vmyOR3
+R0
+!i10b 1
+!s100 lQi^YCzU;ozH4=HiPDYoM0
+R1
+IfzIf<jMf8a39UbHo5R>;P3
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 169 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@o@r3
+vmyOR4
+R0
+!i10b 1
+!s100 :lEahKVf^W>Dnc<NY;C5o3
+R1
+IJnHhazZjhZA_m4BcP`M4_1
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 137 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@o@r4
+vmyOR5
+R0
+!i10b 1
+!s100 [LU8RW4XfoK0cgk=1ZC`82
+R1
+IE7HjL8z]BggDK<I6D8Gjd2
+R2
+R3
+R4
+R5
+R6
+!i122 7
+L0 157 9
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+nmy@o@r5
+vtestbench_cla
+!s110 1728426658
+!i10b 1
+!s100 :joXF=e6XBQ41UP8GmhlK1
+R1
+ImLJ0E=4b`>c0hE1:4E5dP0
+R2
+R3
+w1728413485
+8C:/dinesh/work/ECE 244/New folder/cla_64_bit.vt
+FC:/dinesh/work/ECE 244/New folder/cla_64_bit.vt
+!i122 5
+L0 1 35
+R7
+r1
+!s85 0
+31
+!s108 1728426658.000000
+!s107 C:/dinesh/work/ECE 244/New folder/cla_64_bit.vt|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/dinesh/work/ECE 244/New folder/cla_64_bit.vt|
+!i113 1
+R11
+R12
+vtestbench_cla_64_bit
+R0
+!i10b 1
+!s100 Z?AKn2Hek;0h3dF[0<[2k1
+R1
+I=g_?:K52FFeY^Pn>B^f8D0
+R2
+R3
+w1728426785
+8C:/dinesh/work/ECE 244/testbench.v
+FC:/dinesh/work/ECE 244/testbench.v
+!i122 8
+L0 1 41
+R7
+r1
+!s85 0
+31
+R8
+!s107 C:/dinesh/work/ECE 244/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/dinesh/work/ECE 244/testbench.v|
+!i113 1
+R11
+R12

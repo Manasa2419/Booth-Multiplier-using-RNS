@@ -1,0 +1,141 @@
+Hold: 'clk' report for rns_multiplier
+Wed Dec 18 17:47:00 2024
+Quartus Prime Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Slow 1200mV 85C Model Hold: 'clk'
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Hold: 'clk'                                                                   ;
++-------+-----------+-----------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node ; To Node   ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------+-----------+--------------+-------------+--------------+------------+------------+
+; 0.385 ; prod3[11] ; prod3[11] ; clk          ; clk         ; 0.000        ; 0.098      ; 0.669      ;
+; 0.386 ; prod4[0]  ; prod4[0]  ; clk          ; clk         ; 0.000        ; 0.097      ; 0.669      ;
+; 0.402 ; prod2[16] ; prod2[16] ; clk          ; clk         ; 0.000        ; 0.081      ; 0.669      ;
+; 0.402 ; prod3[7]  ; prod3[7]  ; clk          ; clk         ; 0.000        ; 0.081      ; 0.669      ;
+; 0.403 ; prod5[2]  ; prod5[2]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod5[3]  ; prod5[3]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod5[9]  ; prod5[9]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod5[13] ; prod5[13] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod5[17] ; prod5[17] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[8]  ; prod3[8]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[0]  ; prod2[0]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[1]  ; prod2[1]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[2]  ; prod2[2]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[3]  ; prod2[3]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[5]  ; prod2[5]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[7]  ; prod2[7]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[8]  ; prod2[8]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[10] ; prod2[10] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[11] ; prod2[11] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[12] ; prod2[12] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[13] ; prod2[13] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[14] ; prod2[14] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod2[15] ; prod2[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[0]  ; prod3[0]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[1]  ; prod3[1]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[2]  ; prod3[2]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[3]  ; prod3[3]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[4]  ; prod3[4]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[5]  ; prod3[5]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[6]  ; prod3[6]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[9]  ; prod3[9]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[10] ; prod3[10] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[12] ; prod3[12] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[13] ; prod3[13] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[14] ; prod3[14] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[15] ; prod3[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; prod3[16] ; prod3[16] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.404 ; prod5[0]  ; prod5[0]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[4]  ; prod5[4]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[5]  ; prod5[5]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[6]  ; prod5[6]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[7]  ; prod5[7]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[8]  ; prod5[8]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[10] ; prod5[10] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[11] ; prod5[11] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[12] ; prod5[12] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[14] ; prod5[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[15] ; prod5[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[16] ; prod5[16] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod5[1]  ; prod5[1]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod2[4]  ; prod2[4]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod2[9]  ; prod2[9]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[1]  ; prod4[1]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[2]  ; prod4[2]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[3]  ; prod4[3]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[4]  ; prod4[4]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[5]  ; prod4[5]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[6]  ; prod4[6]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[7]  ; prod4[7]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[8]  ; prod4[8]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[10] ; prod4[10] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[11] ; prod4[11] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[12] ; prod4[12] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[13] ; prod4[13] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[14] ; prod4[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[15] ; prod4[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[16] ; prod4[16] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod4[17] ; prod4[17] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[15] ; prod1[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[14] ; prod1[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[11] ; prod1[11] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[10] ; prod1[10] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[9]  ; prod1[9]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[8]  ; prod1[8]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[7]  ; prod1[7]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[6]  ; prod1[6]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[5]  ; prod1[5]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[4]  ; prod1[4]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[3]  ; prod1[3]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; prod1[2]  ; prod1[2]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.405 ; prod4[9]  ; prod4[9]  ; clk          ; clk         ; 0.000        ; 0.078      ; 0.669      ;
+; 1.047 ; c[1]      ; c[1]      ; clk          ; clk         ; 0.000        ; 0.080      ; 1.313      ;
+; 1.051 ; prod1[1]  ; prod1[1]  ; clk          ; clk         ; 0.000        ; 0.079      ; 1.316      ;
+; 1.211 ; prod1[13] ; prod1[13] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.476      ;
+; 1.273 ; flag      ; c[1]      ; clk          ; clk         ; 0.000        ; -0.334     ; 1.125      ;
+; 1.353 ; c[1]      ; c[0]      ; clk          ; clk         ; 0.000        ; 0.080      ; 1.619      ;
+; 1.375 ; prod2[6]  ; prod2[6]  ; clk          ; clk         ; 0.000        ; 0.080      ; 1.641      ;
+; 1.531 ; c[0]      ; c[0]      ; clk          ; clk         ; 0.000        ; 0.080      ; 1.797      ;
+; 1.590 ; flag      ; c[0]      ; clk          ; clk         ; 0.000        ; -0.334     ; 1.442      ;
+; 1.637 ; c[0]      ; c[1]      ; clk          ; clk         ; 0.000        ; 0.080      ; 1.903      ;
+; 1.937 ; c[0]      ; c[2]      ; clk          ; clk         ; 0.000        ; 0.546      ; 2.669      ;
+; 2.056 ; c[2]      ; c[0]      ; clk          ; clk         ; 0.000        ; -0.367     ; 1.875      ;
+; 2.086 ; flag      ; c[2]      ; clk          ; clk         ; 0.000        ; 0.132      ; 2.404      ;
+; 2.110 ; c[0]      ; prod2[2]  ; clk          ; clk         ; 0.000        ; 0.082      ; 2.378      ;
+; 2.117 ; prod1[12] ; prod1[12] ; clk          ; clk         ; 0.000        ; 0.079      ; 2.382      ;
+; 2.137 ; c[1]      ; c[2]      ; clk          ; clk         ; 0.000        ; 0.546      ; 2.869      ;
+; 2.345 ; c[0]      ; prod2[10] ; clk          ; clk         ; 0.000        ; 0.081      ; 2.612      ;
+; 2.346 ; c[0]      ; prod2[14] ; clk          ; clk         ; 0.000        ; 0.081      ; 2.613      ;
+; 2.357 ; c[1]      ; prod2[2]  ; clk          ; clk         ; 0.000        ; 0.082      ; 2.625      ;
+; 2.383 ; c[0]      ; prod2[4]  ; clk          ; clk         ; 0.000        ; 0.071      ; 2.640      ;
++-------+-----------+-----------+--------------+-------------+--------------+------------+------------+
+
+

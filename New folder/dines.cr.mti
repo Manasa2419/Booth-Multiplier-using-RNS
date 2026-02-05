@@ -1,0 +1,15 @@
+{C:/dinesh/work/ECE 244/New folder/booth.v} {1 {vlog -work work -stats=none {C:/dinesh/work/ECE 244/New folder/booth.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module multiplier
+
+Top level modules:
+	multiplier
+
+} {} {}} {C:/dinesh/work/ECE 244/New folder/booth.vt} {1 {vlog -work work -stats=none {C:/dinesh/work/ECE 244/New folder/booth.vt}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module multiplier_tb
+
+Top level modules:
+	multiplier_tb
+
+} {} {}}

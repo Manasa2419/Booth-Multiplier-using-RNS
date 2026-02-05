@@ -1,0 +1,15 @@
+{D:/din/dinesh/work/ECE 244/New folder/booth2_mul_top.v} {1 {vlog -work work -stats=none {D:/din/dinesh/work/ECE 244/New folder/booth2_mul_top.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module booth2_mul_top
+-- Compiling module booth2_mul_3to2adder
+-- Compiling module booth2_mul_4bit_ahead_adder
+-- Compiling module booth2_mul_4to2compressor
+-- Compiling module booth2_mul_ahead_adder
+-- Compiling module booth2_mul_all_pp_generator
+-- Compiling module booth2_mul_binary_tree_compressor_array
+-- Compiling module booth2_mul_one_pp_generator
+
+Top level modules:
+	booth2_mul_top
+
+} {} {}}
